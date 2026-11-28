@@ -1,0 +1,72 @@
+# ETHICS-SUPER-GUIDANCE-1
+
+Review candidate; production unchanged. Source blob bc3121ad8b41122b4e334746c9fc31fd7c03eac0.
+
+- PASS: 14 dossiers
+- PASS: CH01 four complete move guides
+- PASS: CH01 field coverage
+- PASS: CH01 firewall coverage
+- PASS: CH01 orientation and transfer
+- PASS: CH02 four complete move guides
+- PASS: CH02 field coverage
+- PASS: CH02 firewall coverage
+- PASS: CH02 orientation and transfer
+- PASS: CH03 four complete move guides
+- PASS: CH03 field coverage
+- PASS: CH03 firewall coverage
+- PASS: CH03 orientation and transfer
+- PASS: CH04 four complete move guides
+- PASS: CH04 field coverage
+- PASS: CH04 firewall coverage
+- PASS: CH04 orientation and transfer
+- PASS: CH05 four complete move guides
+- PASS: CH05 field coverage
+- PASS: CH05 firewall coverage
+- PASS: CH05 orientation and transfer
+- PASS: CH06 four complete move guides
+- PASS: CH06 field coverage
+- PASS: CH06 firewall coverage
+- PASS: CH06 orientation and transfer
+- PASS: CH07 four complete move guides
+- PASS: CH07 field coverage
+- PASS: CH07 firewall coverage
+- PASS: CH07 orientation and transfer
+- PASS: CH08 four complete move guides
+- PASS: CH08 field coverage
+- PASS: CH08 firewall coverage
+- PASS: CH08 orientation and transfer
+- PASS: CH09 four complete move guides
+- PASS: CH09 field coverage
+- PASS: CH09 firewall coverage
+- PASS: CH09 orientation and transfer
+- PASS: CH10 four complete move guides
+- PASS: CH10 field coverage
+- PASS: CH10 firewall coverage
+- PASS: CH10 orientation and transfer
+- PASS: CH11 four complete move guides
+- PASS: CH11 field coverage
+- PASS: CH11 firewall coverage
+- PASS: CH11 orientation and transfer
+- PASS: CH12 four complete move guides
+- PASS: CH12 field coverage
+- PASS: CH12 firewall coverage
+- PASS: CH12 orientation and transfer
+- PASS: CH13 four complete move guides
+- PASS: CH13 field coverage
+- PASS: CH13 firewall coverage
+- PASS: CH13 orientation and transfer
+- PASS: CH14 four complete move guides
+- PASS: CH14 field coverage
+- PASS: CH14 firewall coverage
+- PASS: CH14 orientation and transfer
+- PASS: manifest unchanged
+- PASS: readyEnough unchanged
+- PASS: saveCard unchanged
+- PASS: reopenChapter unchanged
+- PASS: renderPflab unchanged
+- PASS: normalize unchanged
+- PASS: importRecovery unchanged
+- PASS: isolated storage
+- PASS: portfolio route
+
+Static checks only. Pressbooks live text inaccessible; case routes based on existing routing manifest. Fictional parallel cases are new. Browser and novice trials, live Pages, exact case evidence reconciliation, real portfolio continuity and Lab import remain pending. Candidate storage deliberately isolated. Promotion requires restoring production storage keys and repeating acceptance. Existing READY rules unchanged; guidance asks for all relevant fields including pressure. No Canvas changes.
