@@ -1,0 +1,239 @@
+{
+  "CH01": {
+    "provenance": "Published report summarized in existing SUPER; no invented clinical facts.",
+    "facts": [
+      "Initial report: a 29-year-old builder arrives at an emergency department after a nail penetrates his boot. Moving the nail is reported to cause severe pain; clinicians provide medication before removing it.",
+      "Later finding: the nail passed between the toes; the foot was uninjured. The report does not establish the pain mechanism or intention."
+    ],
+    "alignment": [
+      "Use the initial report before revealing the later finding.",
+      "Identify what the clinicians could check, including the actual path of the nail.",
+      "Reveal the later finding; compare the injury inference with the reported pain.",
+      "State a bounded judgment that neither dismisses pain nor asserts a mechanism."
+    ],
+    "ceiling": "A short report cannot determine intent, authenticity of pain or diagnosis.",
+    "source": "Existing SUPER HELP.CH01.case_brief",
+    "case": "Nail Through the Boot"
+  },
+  "CH02": {
+    "provenance": "Textbook direction-of-justification formulation; new minimal argument stipulated for exercise.",
+    "facts": [
+      "An official defends a law by saying it is just because the legislature enacted it. No further reason about the law's content is supplied.",
+      "A critic asks whether reasons establishing justice should instead guide enactment. No actual statute or injustice is stipulated."
+    ],
+    "alignment": [
+      "Identify the moral claim.",
+      "Identify enactment as the offered support, not a reason you invent.",
+      "Compare the two directions of explanation.",
+      "State what follows from failure of the offered reason and what does not."
+    ],
+    "ceiling": "The case does not establish whether a particular law is just.",
+    "source": "Saved print edition, pp. 39–40, 47–48",
+    "case": "Law / Direction of Justification"
+  },
+  "CH03": {
+    "provenance": "Historical account summarized from saved textbook; proposed actions are analytical alternatives, not documented opportunities.",
+    "facts": [
+      "Before launch, Boisjoly and other engineers had evidence of earlier seal damage and concern about cold conditions. They advised against launch; managers reversed the recommendation. Boisjoly objected and was not part of the final vote.",
+      "The chapter discusses repeated acceptance of earlier damage as normalization of deviance. Later investigation established seal failure; that later finding was not available at the decision point.",
+      "For the demand ladder, compare continuing to document and communicate a technical objection through available channels with attempting to stop the decision personally. The latter authority is not established."
+    ],
+    "alignment": [
+      "Trace repeated acceptance and role pressure.",
+      "Separate prior warning evidence from later confirmation.",
+      "Name one action and classify its demand level.",
+      "Justify that classification with knowledge, role, feasibility and authority."
+    ],
+    "ceiling": "A disastrous outcome does not establish that every imagined intervention was available or required.",
+    "source": "Saved print edition, pp. 57–59",
+    "case": "Roger Boisjoly / Challenger"
+  },
+  "CH04": {
+    "provenance": "Historical account summarized from saved textbook; no invented thoughts.",
+    "facts": [
+      "Hanna was held captive and subjected to threats and coercion. His captors controlled his confinement and release.",
+      "His published account describes responding to religious coercion and refusing to let his captors decide whom he would hate; he also describes protecting a guard who had treated him kindly.",
+      "For analysis distinguish necessities such as survival and freedom from expectations of controlling a captor's conduct. A survivor's compliance to survive is not stipulated to be morally blameworthy."
+    ],
+    "alignment": [
+      "Separate external constraints, possible influence and reported responses.",
+      "Distinguish genuine needs from revisable expectations without denying harm.",
+      "Identify reported remaining agency rather than infer private experience.",
+      "Bound responsibility; explain why heroic conduct cannot be universally demanded."
+    ],
+    "ceiling": "The reported response neither justifies captivity nor proves what another survivor could do.",
+    "source": "Saved print edition, pp. 76–77",
+    "case": "Hanna / Agency Under Extreme Constraint"
+  },
+  "CH05": {
+    "provenance": "Fictional case recovered from saved textbook, pp. 99–100.",
+    "facts": [
+      "Six enclosed library rooms are reserved for groups of at least three. Individual users must leave if an eligible group waits. Group work is difficult in the open library.",
+      "Noor has reserved a room for a remote clinical-program interview involving potentially confidential material. A group of four arrives shortly before it begins; the librarian requires her to leave despite her explanation."
+    ],
+    "alignment": [
+      "Identify the goods of shared room access and interview privacy.",
+      "Test the rule's goal, fit, notice, authority and burden; identify missing facts.",
+      "Compare a narrow exception with general rule redesign.",
+      "Choose a justified response and distinguish permission to implement it."
+    ],
+    "ceiling": "No exception procedure, alternative room or staff discretion is established.",
+    "source": "Saved print edition, pp. 99–100",
+    "case": "Who Gets the Study Room?"
+  },
+  "CH06": {
+    "provenance": "Historical account summarized from saved textbook, pp. 124–126.",
+    "facts": [
+      "Apartheid denied the Black majority voting rights and imposed racial separation. Mandela participated in nonviolent defiance; later resistance followed repression and banning of the ANC.",
+      "While imprisoned Mandela initiated talks; after release, negotiations led toward the 1994 inclusive election. His government then faced institutional reconstruction. The Truth and Reconciliation Commission identified abuses by the state and liberation movements.",
+      "Compare external pressure and engagement as distinct strategies. The historical sequence does not imply every tactic was authorized or that reconciliation erased injury."
+    ],
+    "alignment": [
+      "Identify the legitimacy defect in rights, membership and contestation.",
+      "Name a bounded aim and limits on means.",
+      "Explain how pressure and engagement can complement one another.",
+      "Identify evidence of changed conditions and a continuing reconstruction responsibility."
+    ],
+    "ceiling": "Negotiation does not imply endorsement; a transition does not settle all justice claims.",
+    "source": "Saved print edition, pp. 124–126",
+    "case": "Mandela / South African Transition"
+  },
+  "CH07": {
+    "provenance": "New fictional instructional reconstruction, not the recovered original composite packet or actual resident records.",
+    "facts": [
+      "At fictional Gulf Pines, Mrs. Alvarez requests help getting to the bathroom. She waits forty minutes and reports discomfort and humiliation. Danielle, a nursing assistant, eventually helps and apologizes.",
+      "Danielle reports covering two care assignments after an unexpected absence; another resident needed immediate assistance. She says she notified the charge nurse, but no substitute arrived.",
+      "A fictional shift roster confirms an unfilled assignment; the request log records the delay. Whether the charge nurse could obtain relief, whether the pattern recurs, and the adequacy of escalation are not established."
+    ],
+    "alignment": [
+      "Compare Alvarez's reported experience with Danielle's workload account; retain both.",
+      "Identify a further standpoint or record, such as the charge nurse or repeated shift logs.",
+      "Distinguish immediate care, shift coordination and staffing policy; choose a provisional level.",
+      "Propose a response that helps Alvarez and investigates the staffing problem without assuming Danielle's motives."
+    ],
+    "ceiling": "One incident does not establish chronic understaffing, deliberate neglect or individual culpability.",
+    "source": "Saved print edition, chapter 7 closing route",
+    "case": "Gulf Pines / Mrs. Alvarez and Danielle"
+  },
+  "CH08": {
+    "provenance": "Fictional advising case recovered from saved textbook, chapter 8.",
+    "facts": [
+      "Leila's mother is seriously ill; Leila is considering whether she can remain in her health-sciences program.",
+      "An approved temporary-leave option allows eligible students to return without reapplying. Her adviser knows this but believes remaining enrolled is best; he presents only continued enrollment with support or withdrawal and later reapplication.",
+      "Suppose she stays, completes the semester and later says she is glad she did. Her eligibility for leave should be checked rather than presumed."
+    ],
+    "alignment": [
+      "Identify the missing relevant option and decision-maker.",
+      "Contrast openly recommending enrollment with withholding information.",
+      "Formulate and test the withholding maxim.",
+      "Assess the method independently of the stipulated beneficial outcome."
+    ],
+    "ceiling": "The case does not establish that strong recommendations are always manipulative.",
+    "source": "Saved print edition, chapter 8, Present-day case — Leila’s adviser",
+    "case": "Leila / Hidden Leave Option"
+  },
+  "CH09": {
+    "provenance": "New fictional instructional reconstruction, not the recovered original composite or clinical evidence.",
+    "facts": [
+      "At fictional Gulf Pines, a respiratory outbreak prompts a proposed fourteen-day suspension of all in-person visits. Administrators aim to reduce exposure; no quantitative effectiveness estimate is supplied.",
+      "Resident A relies on family visits for communication and reassurance; Resident B has a high risk of serious illness and prefers fewer contacts; Resident C can use video calls independently. Families differ in ability to visit remotely. Staff must manage isolation, communication and infection-control work.",
+      "Compare the blanket suspension with a conditional, clinically reviewed essential-support visit policy using appropriate infection-control measures and with remote contact where usable. These are policy-analysis alternatives, not medical recommendations; local clinical feasibility and actual outcomes are unknown."
+    ],
+    "alignment": [
+      "Map benefits and burdens for each resident group, family and staff.",
+      "Compare severity, distribution, duration and uncertainty without invented probabilities.",
+      "Identify two decisive consequences and explain their evidential limits.",
+      "Compare one alternative using the same criteria and identify a liberty concern."
+    ],
+    "ceiling": "No option's medical effectiveness or legal authorization is established by this fictional exercise.",
+    "source": "Saved print edition, chapter 9 closing route",
+    "case": "Gulf Pines / Respiratory-Outbreak Visitation Policy"
+  },
+  "CH10": {
+    "provenance": "Textbook scheduling mechanism recovered; worker profiles newly stipulated for this exercise.",
+    "facts": [
+      "FlexWorks advertises choice of shifts through an app. Workers may ACCEPT or DECLINE; no formal penalty is stated, but high acceptance rates receive priority for attractive future shifts.",
+      "New fictional profiles: Avery has savings and another income source; Jordan relies on these shifts for rent and has little schedule flexibility because of caregiving. Both receive the same short-notice offer; declining may reduce future priority.",
+      "Management praises workers with high acceptance rates as committed and reliable. No historical genealogy of those terms or evidence of deliberate intent is supplied."
+    ],
+    "alignment": [
+      "Compare identical formal choices and different refusal costs.",
+      "Identify control of future scheduling and income dependence.",
+      "Examine the genuine possible value and present function of one evaluative term.",
+      "Compare material changes with changes in evaluative language; explain why neither substitutes for the other."
+    ],
+    "ceiling": "Practical dependence does not erase agency; current function does not establish a value's historical origin or invalidity.",
+    "source": "Saved print edition, p. 202",
+    "case": "FlexWorks"
+  },
+  "CH11": {
+    "provenance": "Textbook three scholarship designs recovered; applicant profiles newly stipulated.",
+    "facts": [
+      "Commonwealth Colleges has limited scholarship funds. Consider entrance scores alone; adjustment for school context and family income; or a baseline award for students from under-resourced schools with remaining funds allocated using multiple academic indicators.",
+      "New fictional profiles: Applicant A attended a well-resourced school and had paid tutoring; Applicant B attended an under-resourced school and worked after class; Applicant C had interrupted schooling because of family care. All meet basic eligibility; exact scores, award amounts and outcomes are not supplied.",
+      "Choose a rule before assuming any of these positions is yours. You know general facts about education and scarcity; you do not know your own position."
+    ],
+    "alignment": [
+      "Compare what a score-only rule misses across positions.",
+      "Choose or revise a rule without privileging your position.",
+      "Explain how the rule could improve fair opportunity and identify remaining barriers.",
+      "State conditions for justified inequality, including liberties, fair opportunity and effects on the least advantaged."
+    ],
+    "ceiling": "This simplified device does not reproduce Rawls's entire original position or establish numerical distributional results.",
+    "source": "Saved print edition, p. 217",
+    "case": "Commonwealth Colleges"
+  },
+  "CH12": {
+    "provenance": "Historical Maathai anchor recovered; new fictional Kijani reconstruction, not historical Green Belt Movement evidence.",
+    "facts": [
+      "Historical anchor: Maathai's Green Belt Movement responded to environmental degradation and women's resource burdens through seedling training, planting and payment for surviving trees; the movement also engaged public governance.",
+      "Fictional Kijani: a community committee offers identical seedling kits and training to residents. Amina lives near the water source and has flexible hours. Beatrice lives farther away and has recurring childcare duties. Both want to participate.",
+      "A volunteer, Rosa, provides childcare during training but misses her own training sessions. The committee controls kit distribution, water access schedules and payment decisions; participants can raise concerns at monthly meetings but do not control the budget.",
+      "A proposed repair offers a rotating, mutually agreed support schedule and closer shared water access if the committee approves resources. Funding, consent, maintenance and long-term effects are not yet established."
+    ],
+    "alignment": [
+      "Compare the same kit across Amina and Beatrice: resource, conversion, opportunity and actual activity.",
+      "Trace Rosa's support labor and its possible cost to her own capability.",
+      "Identify decision authority, resource control and recurring burden.",
+      "Propose a feasible repair with consent, authorization and monitoring of transferred burdens."
+    ],
+    "ceiling": "The fictional participant details are not claims about Maathai's actual organization; an opportunity is not an achieved functioning.",
+    "source": "Saved print edition, chapter 12, In the World — Wangari Maathai; closing route",
+    "case": "Maathai Historical Anchor / Kijani Community Tree Project"
+  },
+  "CH13": {
+    "provenance": "Gage historical anchor recovered; new fictional Changed Agent case, not a medical report or diagnosis.",
+    "facts": [
+      "Historical anchor: Harlow reported behavioral changes after Gage's brain injury; later evidence of sustained stagecoach work complicates dramatic retellings. The record does not establish a complete theory of personality or responsibility.",
+      "Fictional Changed Agent: Alex, a warehouse inventory worker, returns after a documented injury. An occupational assessment reports temporary difficulty retaining multi-step instructions and recommends written checklists and supervised retraining. No finding about general moral competence is made.",
+      "Before the checklist is supplied, Alex misses a required verification step, causing a shipment error. Alex reports trying to follow remembered instructions. The employer has records of the recommendation and of the error; whether Alex understood the instruction at that moment remains uncertain.",
+      "Compare corrective training, repair of the shipment, temporary task adjustments and proportionate protection. A clinician assesses capacity; an employer may make role-specific decisions within applicable rules; neither a prediction nor a diagnosis alone establishes unrestricted authority."
+    ],
+    "alignment": [
+      "Distinguish recorded evidence, reported experience and uncertain capacity at the time.",
+      "Test whether the particular act may be excused, whether ordinary expectations are inappropriate in a relevant respect, or neither/unclear.",
+      "Separate blame from repair, support, protection and changed conditions.",
+      "Specify standing and limits for action based on evidence rather than prediction alone."
+    ],
+    "ceiling": "No diagnosis, legal conclusion or blanket exemption follows from the fictional facts.",
+    "source": "Saved print edition, chapter 13, Phineas Gage and the story about Phineas Gage",
+    "case": "Gage / The Changed Agent"
+  },
+  "CH14": {
+    "provenance": "Saved textbook's reports of Emergence World and Asilomar/Cambridge; not independently replicated here.",
+    "facts": [
+      "The chapter describes simulated AI agents that worked, communicated and voted. Some registered threats yet later acted on them; some logged objections yet voted with peers. These are reported simulation behaviors, not evidence of consciousness or moral standing.",
+      "Asilomar involved scientists coordinating research under proposed risk-matched safeguards despite disagreement. The chapter describes limits on wider public participation and subsequent Cambridge public review and locally adopted rules.",
+      "For a proposed human-governed AI application, compare an inspectable recommendation with a decision people cannot meaningfully contest. This is a conditional design contrast, not an additional reported experimental result."
+    ],
+    "alignment": [
+      "Separate affected humans, machine competence, consciousness evidence and moral standing.",
+      "Identify a tool or process; test inspectability, override and correction.",
+      "Trace objections, unheard costs and whether signals change decisions.",
+      "Propose a bounded shared task and an accountable return route that checks whether detected problems are actually contained."
+    ],
+    "ceiling": "Simulated behavior is not human experience; agreement, detection and containment are distinct; mixing models is not a general cure.",
+    "source": "Saved print edition, pp. 287–292",
+    "case": "Emergence World (2026), with Asilomar to Cambridge"
+  }
+}
