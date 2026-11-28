@@ -1,0 +1,130 @@
+{
+  "source": "Ethics-Beyond-Boundaries-1795380515._print.pdf; CH01 existing SUPER case brief",
+  "live_verified": false,
+  "cases": {
+    "CH01": {
+      "kind": "Existing SUPER case brief",
+      "brief": "Read the existing Nail Through the Boot case brief below. The reported pain and the absence of a foot injury are distinct observations; the report does not establish the explanation of pain.",
+      "source": "Existing SUPER HELP.CH01.case_brief",
+      "gap": false
+    },
+    "CH02": {
+      "kind": "Textbook formulation",
+      "brief": "Consider the textbook's question: does enactment make a law just, or should a legislature enact it because it is just? For this bounded exercise, examine the claim that a law is just because it was enacted. Contrast the reverse direction; no particular statute or additional facts are stipulated.",
+      "source": "Saved print edition, pp. 39–40, 47–48",
+      "gap": false
+    },
+    "CH03": {
+      "kind": "Historical account",
+      "brief": "The chapter describes engineers warning of a serious safety risk before the Challenger launch. Their recommendation against launch was reversed by managers; Boisjoly objected but did not participate in the final decision. Repeated acceptance of earlier damage is discussed as normalization of deviance. Distinguish evidence available before the decision from later findings. Identify a specific action and its authority boundary; do not assume every imaginable intervention was feasible.",
+      "source": "Saved print edition, pp. 57–59",
+      "gap": false
+    },
+    "CH04": {
+      "kind": "Historical account",
+      "brief": "The chapter recounts Hanna's captivity, coercion and reported responses, including his refusal to let his captors determine whom he would hate. His captors controlled his confinement; his account describes remaining choices about his responses. The account does not make heroic conduct obligatory for other survivors. Use the text, not conjecture about his inner life.",
+      "source": "Saved print edition, pp. 76–77",
+      "gap": false
+    },
+    "CH05": {
+      "kind": "Fictional case from textbook",
+      "brief": "The college library has six enclosed rooms, reserved for groups of at least three. An individual must leave when an eligible group waits. Noor has reserved a room for a remote clinical-program interview where confidential material may be discussed. A group of four arrives shortly before the interview, and a librarian requires Noor to leave. The policy's author, notice, exception procedure and authority to grant one remain questions, not stipulated facts.",
+      "source": "Saved print edition, pp. 99–100",
+      "gap": false
+    },
+    "CH06": {
+      "kind": "Historical account",
+      "brief": "Under apartheid, the Black majority lacked voting rights and faced legally enforced racial separation. The chapter traces Mandela's changing strategies, including nonviolent resistance, later resistance under repression, talks while imprisoned, release, negotiations and the 1994 inclusive election, followed by institutional reconstruction. It notes wrongdoing by both state and liberation movements. Compare changes in conditions and responsibilities rather than assume a just cause licenses every means.",
+      "source": "Saved print edition, pp. 124–126",
+      "gap": false
+    },
+    "CH07": {
+      "kind": "Case packet not recovered",
+      "brief": "The textbook names Gulf Pines, Mrs. Alvarez and CNA Danielle as a composite case. It does not supply their full circumstances in the retrieved passage. Obtain the assigned incident account, both standpoints and staffing/workflow evidence from your instructor before answering the case-specific moves. Do not substitute the pharmacy example.",
+      "source": "Saved print edition, chapter 7 closing route",
+      "gap": true
+    },
+    "CH08": {
+      "kind": "Fictional case from textbook",
+      "brief": "Leila is considering whether to remain in a health-sciences program after her mother's serious illness. The adviser knows of an approved temporary-leave option for eligible students, with return without reapplication. Believing continued enrollment best, he withholds it and presents remaining with support or withdrawing and applying again. The case supposes she stays and later welcomes the outcome. Evaluate the method independently of that outcome.",
+      "source": "Saved print edition, chapter 8, Present-day case — Leila’s adviser",
+      "gap": false
+    },
+    "CH09": {
+      "kind": "Case packet not recovered",
+      "brief": "The textbook identifies a composite Gulf Pines respiratory-outbreak visitation case, but the retrieved passage does not specify the actual restrictions or affected residents. Obtain the assigned policy, group circumstances, evidence and alternatives before completing the case-specific moves. Do not invent probabilities or substitute the campus closure example.",
+      "source": "Saved print edition, chapter 9 closing route",
+      "gap": true
+    },
+    "CH10": {
+      "kind": "Fictional case from textbook; individual profiles pending",
+      "brief": "FlexWorks advertises freedom to choose shifts. Workers select shifts in an app; declining is not formally punished, but high acceptance rates receive priority for attractive future shifts. Examine income dependence and control of scheduling separately from the language of flexibility, commitment and independence. The text does not stipulate individual worker profiles; obtain those if assigned, or explicitly label any contrasting circumstances as conditional hypotheses.",
+      "source": "Saved print edition, p. 202",
+      "gap": true
+    },
+    "CH11": {
+      "kind": "Fictional case from textbook; individual profiles pending",
+      "brief": "Commonwealth Colleges considers three scholarship designs: entrance scores alone; adjustment for school context and family income; and baseline awards for students from under-resourced schools followed by several academic indicators for remaining funds. Compare the rules without knowing your own applicant position. Detailed applicant profiles and numerical outcomes are not stipulated here; request them if assigned or use explicitly conditional comparisons.",
+      "source": "Saved print edition, p. 217",
+      "gap": true
+    },
+    "CH12": {
+      "kind": "Historical anchor recovered; fictional packet pending",
+      "brief": "The chapter recounts Maathai's Green Belt Movement: rural women's burdens from environmental degradation, training to grow seedlings, payments for surviving seedlings and connections to public governance. The separate Kijani project is named but its participants and resource arrangements were not recovered. Obtain that packet before answering the Kijani-specific comparisons; do not treat the historical account or laptop demonstration as the fictional project.",
+      "source": "Saved print edition, chapter 12, In the World — Wangari Maathai; closing route",
+      "gap": true
+    },
+    "CH13": {
+      "kind": "Historical anchor recovered; bounded packet pending",
+      "brief": "The chapter describes Gage's injury, Harlow's reported changes in behavior and later evidence of work as a stagecoach driver. It cautions that later retellings added unsupported details. The separate Changed Agent packet has not been recovered. Obtain it before making case-specific responsibility judgments; retain the distinction between explanation, excuse, exemption and appropriate response. No diagnosis is required.",
+      "source": "Saved print edition, chapter 13, Phineas Gage and the story about Phineas Gage",
+      "gap": true
+    },
+    "CH14": {
+      "kind": "Textbook account of simulation and historical comparison",
+      "brief": "The chapter reports that Emergence World agents sometimes recognized a threat without preventing subsequent harm, and that agents could register objections in logged reasoning yet vote with peers. These are simulated behaviors, not evidence of consciousness or moral status. Compare Asilomar's bounded scientific cooperation with Cambridge's wider public review of research governance. Keep the cases distinct; neither detection nor agreement establishes adequate correction.",
+      "source": "Saved print edition, pp. 287–292",
+      "gap": false
+    }
+  },
+  "checks": [
+    "original manifest exact",
+    "CH01 evidence panel",
+    "CH01 route exists",
+    "CH02 evidence panel",
+    "CH02 route exists",
+    "CH03 evidence panel",
+    "CH03 route exists",
+    "CH04 evidence panel",
+    "CH04 route exists",
+    "CH05 evidence panel",
+    "CH05 route exists",
+    "CH06 evidence panel",
+    "CH06 route exists",
+    "CH07 evidence panel",
+    "CH07 route exists",
+    "CH08 evidence panel",
+    "CH08 route exists",
+    "CH09 evidence panel",
+    "CH09 route exists",
+    "CH10 evidence panel",
+    "CH10 route exists",
+    "CH11 evidence panel",
+    "CH11 route exists",
+    "CH12 evidence panel",
+    "CH12 route exists",
+    "CH13 evidence panel",
+    "CH13 route exists",
+    "CH14 evidence panel",
+    "CH14 route exists",
+    "readyEnough unchanged",
+    "saveCard unchanged",
+    "reopenChapter unchanged",
+    "renderPflab unchanged",
+    "normalize unchanged",
+    "importRecovery unchanged",
+    "route target total",
+    "portfolio schema",
+    "candidate isolated"
+  ]
+}
