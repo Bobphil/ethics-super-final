@@ -1,0 +1,464 @@
+{
+  "CH01": {
+    "life": "When someone disappoints you, an explanation can become a judgment before you have checked it.",
+    "goal": "Separate what happened, what you inferred, what new evidence changes, and what you can responsibly conclude.",
+    "evidence": "Read the boot case and its published-report limitation. The nail passing between the toes changes the injury account; it does not establish the cause or authenticity of the pain.",
+    "parallel": "A classmate misses a group meeting. Later you learn their bus broke down; you still had to finish the presentation.",
+    "moves": [
+      {
+        "why": "Separate the missed meeting and extra work from the inference that they do not care.",
+        "how": "List the missed meeting and extra work; put motive in a separate inference column.",
+        "example": "The absence is recorded; indifference is inferred.",
+        "check": "Did you distinguish the event from its meaning?"
+      },
+      {
+        "why": "Identify information that could change your interpretation.",
+        "how": "Name a missing fact or standpoint and explain how it would matter.",
+        "example": "The bus breakdown could change the motive inference.",
+        "check": "Did you explain what the missing information could change?"
+      },
+      {
+        "why": "Compare the first interpretation with the later evidence.",
+        "how": "Write what changed and what consequence remained.",
+        "example": "The blame inference weakens; the extra work remains.",
+        "check": "Did you preserve the consequence?"
+      },
+      {
+        "why": "Decide what response the current evidence supports.",
+        "how": "Name a proportionate response and a conclusion you cannot yet draw.",
+        "example": "Ask about communication and workload rather than declare bad character.",
+        "check": "Is your judgment narrower than your evidence?"
+      }
+    ],
+    "transfer": "A friend fails to answer a message. What can you conclude, and what should you check?"
+  },
+  "CH02": {
+    "life": "Rules and confident claims are everywhere in school, work and public life.",
+    "goal": "Identify a claim, its supporting reason, the direction of justification and its limit.",
+    "evidence": "Use the Euthyphro discussion and the law/direction-of-justification case. Write the authority claim and the proposed reason separately; do not treat authority approval as proof of justice.",
+    "parallel": "A club chair says a ban on late arrivals is fair because the chair approved it; another member says approval should depend on reasons about disruption and access.",
+    "moves": [
+      {
+        "why": "State the claim before debating it.",
+        "how": "Write one sentence identifying the rule and the claimed moral status.",
+        "example": "The ban is fair, not merely official.",
+        "check": "Did you distinguish the moral claim from the fact of approval?"
+      },
+      {
+        "why": "Find the actual support.",
+        "how": "Quote or paraphrase the offered reason; distinguish it from a better reason you might supply.",
+        "example": "The chair approved it is the offered reason; disruption is a different possible reason.",
+        "check": "Did you avoid substituting your own reason?"
+      },
+      {
+        "why": "Test the direction of justification.",
+        "how": "Write both directions: approval makes it just; reasons for justice warrant approval. Compare them.",
+        "example": "The second direction asks for reasons independent of the chair's approval.",
+        "check": "Did you say which claim is doing the explaining?"
+      },
+      {
+        "why": "Limit your conclusion.",
+        "how": "Identify what rejecting the offered reason establishes and what remains open.",
+        "example": "Approval alone is insufficient; the ban might still be justified by other reasons.",
+        "check": "Did you avoid proving the opposite by default?"
+      }
+    ],
+    "transfer": "A manager says a policy is right because headquarters approved it. Reverse the direction and state what remains unresolved."
+  },
+  "CH03": {
+    "life": "Repeated workplace and classroom practices can train people to overlook problems or speak up.",
+    "goal": "Explain how practices form judgment and calibrate what action can reasonably be demanded at a particular time.",
+    "evidence": "Use the Challenger account in the reading. Identify a specific decision point, what the engineer knew then, available actions, authority and pressures. Do not use later knowledge as earlier evidence.",
+    "parallel": "A student employee sees a damaged ladder, knows the safety procedure, can notify a supervisor but cannot close the building.",
+    "moves": [
+      {
+        "why": "Trace formation.",
+        "how": "List a repeated practice, incentive or role and explain how it affects attention or action.",
+        "example": "Repeated pressure to finish quickly can normalize overlooking defects.",
+        "check": "Did you explain formation without excusing it?"
+      },
+      {
+        "why": "Identify the facts requiring judgment.",
+        "how": "List the known risk, available procedure and limits of the role.",
+        "example": "The damage is visible; the employee can report it, not decide the building's status.",
+        "check": "Did you use facts available at the time?"
+      },
+      {
+        "why": "Classify one specific action.",
+        "how": "Name the action; choose required, strongly warranted, permissible or beyond reasonable demand; explain in the next move.",
+        "example": "Reporting the defect may be required; personally closing the building may exceed authority.",
+        "check": "Did you classify an action rather than a person?"
+      },
+      {
+        "why": "Defend the demand boundary.",
+        "how": "Connect your selection to knowledge, role, feasible alternatives and risk.",
+        "example": "Reporting is feasible and relevant to safety; authority to close is not established.",
+        "check": "Did you explain why a more demanding action may not be required?"
+      }
+    ],
+    "transfer": "A team member discovers an accounting discrepancy before submission. What response is reasonable within their role?"
+  },
+  "CH04": {
+    "life": "You cannot control every event, but you can investigate what response remains possible.",
+    "goal": "Distinguish control, influence, remaining agency and reasonable responsibility without dismissing harm.",
+    "evidence": "Use the Hanna account and the chapter's Stoic and Epicurean distinctions. Identify actual constraints from the account; do not speculate about his inner state or equate everyday inconvenience with captivity.",
+    "parallel": "A student loses a work shift when the employer closes unexpectedly. They cannot reverse the closure, may ask about alternatives, and can decide whom to contact.",
+    "moves": [
+      {
+        "why": "Map control.",
+        "how": "Sort circumstances into outside control, partly influenceable and immediate response.",
+        "example": "Closure is outside control; asking about replacement hours is influence; sending a message is an immediate response.",
+        "check": "Did you avoid treating influence as guaranteed control?"
+      },
+      {
+        "why": "Examine desire and necessity.",
+        "how": "Identify a genuine need and a revisable expectation; explain why revision does not erase harm.",
+        "example": "Income matters; expecting this exact shift to return may be revisable.",
+        "check": "Did you preserve the real need?"
+      },
+      {
+        "why": "Identify remaining agency.",
+        "how": "Name a feasible action and any support it requires.",
+        "example": "Contact the supervisor and seek emergency support if available.",
+        "check": "Did you avoid demanding action that is unavailable?"
+      },
+      {
+        "why": "Bound responsibility.",
+        "how": "Explain what is reasonable to expect and what exceeds actual power.",
+        "example": "The student can seek options but cannot guarantee replacement income.",
+        "check": "Did you avoid blaming the person for the constraint?"
+      }
+    ],
+    "transfer": "A family member faces an unavoidable delay. Identify one controllable response and one concern that still matters."
+  },
+  "CH05": {
+    "life": "College and workplace rules may pursue worthwhile goals while burdening particular people.",
+    "goal": "Test whether a specific rule deserves compliance, an exception, authorized adjustment or redesign.",
+    "evidence": "Read the study-room case and identify the actual rule, its purpose, affected users and exception conditions. Purpose, commonness, fit, knowability, determination and burden mean goal, shared benefit, effectiveness, clarity, choice of rule and cost of compliance.",
+    "parallel": "A library limits bookings to one hour to share space; a student needs extra time for an accessible exam arrangement. Staff have an accommodation procedure.",
+    "moves": [
+      {
+        "why": "Identify competing goods.",
+        "how": "List the benefit of the rule and the competing need; explain both.",
+        "example": "Shared availability and accessible testing are real goods.",
+        "check": "Did you avoid reducing the case to good versus evil?"
+      },
+      {
+        "why": "Test the claim to bind.",
+        "how": "Check goal, shared benefit, fit, clarity, alternative rules and burden; name the decisive consideration.",
+        "example": "The time limit helps sharing, but an accommodation may preserve access.",
+        "check": "Did you explain why that consideration matters?"
+      },
+      {
+        "why": "Separate exception from invalidity.",
+        "how": "Compare the general rule with the particular application.",
+        "example": "An authorized exam exception need not eliminate booking limits.",
+        "check": "Did you distinguish a local defect from a general one?"
+      },
+      {
+        "why": "Select and justify a response.",
+        "how": "Choose the listed response; use the Output Card to state who may authorize it and why.",
+        "example": "An authorized adjustment may fit better than ignoring the rule.",
+        "check": "Did you distinguish justification from permission?"
+      }
+    ],
+    "transfer": "A workplace attendance rule conflicts with a documented accommodation. What should be examined before deciding how to respond?"
+  },
+  "CH06": {
+    "life": "People face authority in workplaces, schools and civic life; having power does not settle whether its use is justified.",
+    "goal": "Assess legitimacy, bounded resistance, strategy change and responsibilities for reconstruction.",
+    "evidence": "Use the Mandela transition account and the Hobbes, Locke and Rousseau readings. Identify the relevant historical conditions and changes from the text; do not assume all tactics are justified or that negotiation ends injustice.",
+    "parallel": "A tenant association challenges an unfair maintenance policy. Residents document complaints, seek outside review and meet management when it offers a credible appeal process.",
+    "moves": [
+      {
+        "why": "Diagnose legitimacy.",
+        "how": "Identify who is governed, whose voice is missing and the authority's claimed basis.",
+        "example": "A rule imposed without meaningful complaint access weakens the claim to legitimate governance.",
+        "check": "Did you distinguish power from reasons to obey?"
+      },
+      {
+        "why": "Bound resistance.",
+        "how": "Name one justified aim, one limit on means and who is affected.",
+        "example": "Seeking review is defensible; unrelated tenants should not be targeted.",
+        "check": "Did you avoid treating a just aim as unlimited permission?"
+      },
+      {
+        "why": "Compare pressure and engagement.",
+        "how": "Name an external action and an internal negotiation; explain how they can complement each other.",
+        "example": "Documenting complaints supports negotiation without accepting the existing rule.",
+        "check": "Did you distinguish engagement from endorsement?"
+      },
+      {
+        "why": "Specify a transition trigger.",
+        "how": "Identify an observable change that warrants reconsidering strategy and a remaining repair task.",
+        "example": "A credible appeal route may justify negotiation; actual repairs still need verification.",
+        "check": "Did you specify evidence rather than a vague hope?"
+      }
+    ],
+    "transfer": "A student organization disputes an unfair policy. What new condition would justify changing strategy without abandoning the concern?"
+  },
+  "CH07": {
+    "life": "A conflict often looks different to the person receiving a service and the person providing it.",
+    "goal": "Expand moral visibility and locate responsibility without erasing the original harm.",
+    "evidence": "Use the Mrs. Alvarez and Danielle case. Record each standpoint separately; distinguish reported experience from your inference. Look for individual and institutional conditions.",
+    "parallel": "A customer waits a long time for a prescription; the pharmacy worker is covering two stations after a staffing shortage.",
+    "moves": [
+      {
+        "why": "Compare standpoints.",
+        "how": "Write the burden visible from each position and one newly visible condition.",
+        "example": "The customer's delay remains; staffing pressure becomes visible.",
+        "check": "Did you retain both burdens?"
+      },
+      {
+        "why": "Seek corrective evidence.",
+        "how": "Name an additional person or record and what it could clarify.",
+        "example": "A staffing schedule could clarify whether the shortage is recurring.",
+        "check": "Did you distinguish possible evidence from established fact?"
+      },
+      {
+        "why": "Locate responsibility.",
+        "how": "Choose a level and explain it in your final judgment; if insufficient evidence, say so.",
+        "example": "Immediate communication may be individual; staffing allocation may be institutional.",
+        "check": "Did you separate the tasks different parties can perform?"
+      },
+      {
+        "why": "Propose a proportionate response.",
+        "how": "Name who should act, what they can do and what evidence remains needed.",
+        "example": "Inform the customer and investigate staffing before assigning blame.",
+        "check": "Did you protect the affected person without scapegoating?"
+      }
+    ],
+    "transfer": "A classmate is slow to reply in a group project. What additional standpoint could change your response?"
+  },
+  "CH08": {
+    "life": "Helping someone can become controlling when you decide what they are allowed to know.",
+    "goal": "Distinguish reason-giving from manipulation and evaluate the principle behind an action.",
+    "evidence": "Use Leila's hidden leave option. Identify the options, information, adviser's purpose and Leila's decision role from the case. A maxim is the principle on which someone acts.",
+    "parallel": "A friend hides an affordable training option from another friend because they prefer that person to remain in their current job.",
+    "moves": [
+      {
+        "why": "Locate the agency problem.",
+        "how": "List available options, disclosed information and who decides; name the main concern.",
+        "example": "The hidden option changes the person's ability to decide.",
+        "check": "Did you distinguish information from the final choice?"
+      },
+      {
+        "why": "Compare influence methods.",
+        "how": "Describe giving reasons openly versus engineering the result through withholding.",
+        "example": "Recommending the current job with reasons differs from hiding training information.",
+        "check": "Did you avoid treating every recommendation as manipulation?"
+      },
+      {
+        "why": "Test the maxim.",
+        "how": "Write a rule in the form When X, I will Y for Z; ask whether it can coherently guide all relevantly similar cases and be rationally willed.",
+        "example": "When I prefer an outcome, I hide relevant options to secure it; test the general practice and its effect on informed choice.",
+        "check": "Did you test a principle rather than merely ask whether you like it?"
+      },
+      {
+        "why": "Judge respect for agency.",
+        "how": "Explain how the method treats the person's reasoning and propose a respectful alternative.",
+        "example": "Disclose the option and give reasons for the recommendation.",
+        "check": "Did you distinguish a good outcome from a justified method?"
+      }
+    ],
+    "transfer": "Someone uses AI to select options for a family member without revealing alternatives. What would respectful assistance require?"
+  },
+  "CH09": {
+    "life": "Policies that help many people can impose serious costs on others.",
+    "goal": "Compare benefits, burdens, uncertainty, liberty and feasible alternatives without treating forecasts as certainty.",
+    "evidence": "Use the respiratory-outbreak visitation case. Identify the actual policy and affected groups. Use only the evidence provided; if probabilities are missing, say unknown rather than invent numbers.",
+    "parallel": "A campus proposes closing a study building early to reduce costs. Day students have alternatives; evening students have fewer options.",
+    "moves": [
+      {
+        "why": "Map unequal effects.",
+        "how": "Make rows for each affected group and columns for benefit, burden and evidence.",
+        "example": "Day students may have other rooms; evening students may lose study access.",
+        "check": "Did you examine groups separately?"
+      },
+      {
+        "why": "Assess aggregation.",
+        "how": "Compare number affected, severity, distribution and uncertainty.",
+        "example": "Small savings for many need not outweigh severe loss for a few.",
+        "check": "Did you avoid counting people as the only criterion?"
+      },
+      {
+        "why": "Prioritize consequences.",
+        "how": "Name two effects, explain their weight and state confidence.",
+        "example": "Cost savings and loss of evening access matter; exact effects require evidence.",
+        "check": "Did you separate forecast from certainty?"
+      },
+      {
+        "why": "Compare an alternative.",
+        "how": "Use the same criteria for a less restrictive option and state a tradeoff.",
+        "example": "Reduced hours in one wing may save less money while preserving some access.",
+        "check": "Did you compare both benefits and burdens?"
+      }
+    ],
+    "transfer": "A shared household proposes a new rule to save money. Who bears the costs, and what less restrictive option exists?"
+  },
+  "CH10": {
+    "life": "A formally free choice may be shaped by money, dependence and inherited ideas of loyalty.",
+    "goal": "Separate material conditions shaping choice from the history and function of evaluative language.",
+    "evidence": "Use FlexWorks' ACCEPT/DECLINE case. Compare workers' actual circumstances from the text; examine the evaluative terms used. Marx and Nietzsche are distinct lenses, not interchangeable accusations.",
+    "parallel": "Two workers may decline an extra shift. One has savings; the other depends on future hours. The manager praises workers who accept as loyal.",
+    "moves": [
+      {
+        "why": "Compare formal and practical choice.",
+        "how": "List the identical options and each worker's likely costs of refusal using the case evidence.",
+        "example": "Both may decline, but dependence on future hours can make refusal costly.",
+        "check": "Did you preserve agency while identifying unequal leverage?"
+      },
+      {
+        "why": "Identify a material condition.",
+        "how": "Name the resource, rule or dependency that changes the cost of refusal.",
+        "example": "Control over future scheduling may affect practical freedom.",
+        "check": "Did you distinguish a documented condition from a guessed motive?"
+      },
+      {
+        "why": "Examine a value term.",
+        "how": "Name a term, its genuine possible value, its present function and what history would be needed to establish its origin.",
+        "example": "Loyalty can name mutual commitment but may obscure pressure to accept shifts; history requires evidence.",
+        "check": "Did you avoid assuming the value is false because of its use or origin?"
+      },
+      {
+        "why": "Compare the lenses.",
+        "how": "Describe one material repair and one value-language repair; explain why each leaves a different question open.",
+        "example": "Predictable hours reduce dependence; redefining loyalty can challenge unfair stigma; neither automatically accomplishes both.",
+        "check": "Did you keep the two diagnoses distinct?"
+      }
+    ],
+    "transfer": "An unpaid internship is called a sign of ambition. What material constraint and value judgment should you investigate separately?"
+  },
+  "CH11": {
+    "life": "Rules can appear fair when they favor the position you happen to occupy.",
+    "goal": "Design a rule without relying on your known advantage and examine fair opportunity and inequality.",
+    "evidence": "Use Commonwealth Colleges and the original-position reading. Compare applicant conditions, preserve knowledge of general social circumstances, and do not equate this exercise with Rawls's complete theory.",
+    "parallel": "A college allocates tutoring appointments by first click. Some students have constant internet; others work when slots open.",
+    "moves": [
+      {
+        "why": "Test a neutral-looking rule.",
+        "how": "Identify the common rule and differences in ability to benefit.",
+        "example": "First click treats requests alike but internet and work schedules affect access.",
+        "check": "Did you distinguish formal access from real opportunity?"
+      },
+      {
+        "why": "Design behind a simplified veil.",
+        "how": "List possible positions; propose a rule without assuming which is yours.",
+        "example": "Reserve appointment windows and offer multiple booking channels.",
+        "check": "Did you avoid relying on your own position?"
+      },
+      {
+        "why": "Test opportunity.",
+        "how": "Explain how the rule affects different positions and what barrier remains.",
+        "example": "Multiple channels help access but work conflicts may remain.",
+        "check": "Did you identify a concrete opportunity change?"
+      },
+      {
+        "why": "Justify inequality.",
+        "how": "Consider equal basic liberties and fair opportunity first; then ask whether inequalities benefit the least advantaged relative to feasible alternatives.",
+        "example": "Extra appointments for those with fewer alternatives may be defensible if other requirements are met.",
+        "check": "Did you avoid equating higher average benefit with justice?"
+      }
+    ],
+    "transfer": "Design a fair allocation of limited lab time without knowing your schedule or resources."
+  },
+  "CH12": {
+    "life": "Receiving a resource is different from being able to use it; support often depends on other people's labor.",
+    "goal": "Compare conversion conditions, effective capabilities, care, power and durability.",
+    "evidence": "Distinguish the historical Maathai anchor from the fictional Kijani project. Use the project's actual participants, resources and support arrangements from the reading. Capability means a genuine opportunity, functioning means what is actually done.",
+    "parallel": "Two students receive identical laptops. One has reliable internet and study time; the other lacks internet and has care duties. A relative offers extra childcare.",
+    "moves": [
+      {
+        "why": "Compare conversion.",
+        "how": "Choose two participants, one shared resource, their conversion conditions and actual opportunities.",
+        "example": "The laptop offers different usable study opportunities depending on internet and time.",
+        "check": "Did you distinguish resource, opportunity and actual use?"
+      },
+      {
+        "why": "Trace support.",
+        "how": "Identify recurring care work, who supplies it and the possible cost to that person.",
+        "example": "Extra childcare may help study but consume the relative's time.",
+        "check": "Did you treat the supporter as a person with their own opportunities?"
+      },
+      {
+        "why": "Audit power and burden.",
+        "how": "Identify who decides, controls resources and performs support work; mark unknowns.",
+        "example": "The student and relative need a voice in the arrangement; control of scheduling matters.",
+        "check": "Did you distinguish participation from decision power?"
+      },
+      {
+        "why": "Design durable repair.",
+        "how": "Propose a feasible change, who would authorize it, and how to monitor shifted burdens.",
+        "example": "Internet access and mutually agreed childcare support may improve opportunity; check the relative's workload.",
+        "check": "Did you avoid moving the problem invisibly to someone else?"
+      }
+    ],
+    "transfer": "Two workers receive identical training access but different scheduling support. What would make access genuinely usable?"
+  },
+  "CH13": {
+    "life": "Changes in a person's capacities can matter to responsibility without settling every question of blame or support.",
+    "goal": "Separate historical evidence, explanation, excuse, exemption and forward-looking responsibility.",
+    "evidence": "Use the Gage record and the Changed Agent teaching case separately. Identify what is documented and what is added in retellings. Do not diagnose people or infer responsibility directly from a medical label.",
+    "parallel": "A worker makes an error during a temporary, documented equipment failure; another hypothetical worker has a documented capacity limitation relevant to a task. No diagnosis is inferred.",
+    "moves": [
+      {
+        "why": "Reconstruct capacities.",
+        "how": "List evidence about capacity at the time, changes and uncertain claims.",
+        "example": "Equipment failure may affect what was possible; a capacity limitation needs relevant evidence.",
+        "check": "Did you distinguish record from story?"
+      },
+      {
+        "why": "Distinguish excuse and exemption.",
+        "how": "Ask whether ordinary responsibility applies but this act is excused, or whether ordinary expectations are not appropriate in the relevant respect; allow neither or unclear.",
+        "example": "An unavoidable equipment failure may excuse an act without exempting the person from ordinary responsibility.",
+        "check": "Did you explain why the category fits rather than label the person?"
+      },
+      {
+        "why": "Sort responses.",
+        "how": "Compare blame, support, repair, protection and changed conditions; state evidence needed for each.",
+        "example": "Repair equipment and protect affected people; further blame requires evidence of controllable conduct.",
+        "check": "Did you preserve responsibility to respond even if blame is reduced?"
+      },
+      {
+        "why": "Audit authority and limits.",
+        "how": "Name who has a legitimate role, what evidence is required and limits on prediction-based action.",
+        "example": "A supervisor may review work conditions; a prediction alone does not authorize unrestricted exclusion.",
+        "check": "Did you distinguish explanation from authority to act?"
+      }
+    ],
+    "transfer": "A team member's abilities change temporarily. What evidence would help you decide what to expect and what support to offer?"
+  },
+  "CH14": {
+    "life": "AI and institutions can help us decide while making it harder to notice whose judgment or concerns have been displaced.",
+    "goal": "Separate competence, experience and standing; inspect tool dependence, missing concerns and correctable shared action.",
+    "evidence": "Use Emergence World and the Asilomar/Cambridge discussions from the reading. Keep observed system behavior separate from claims about consciousness, motives or hidden costs. The historical cases are not interchangeable with the simulated case.",
+    "parallel": "A college uses an automated advising tool. Processing is faster, but some students report missing options. Staff and students disagree about whether the tool should remain.",
+    "moves": [
+      {
+        "why": "Distinguish who counts.",
+        "how": "List affected people and systems; separately state evidence of competence, experience and moral standing.",
+        "example": "Fast processing shows task competence, not consciousness; affected students have standing.",
+        "check": "Did you avoid settling moral status from performance alone?"
+      },
+      {
+        "why": "Test extension or enclosure.",
+        "how": "Check whether people can inspect, refuse, override and correct recommendations.",
+        "example": "A tool may extend judgment if advisers can review options and override it meaningfully.",
+        "check": "Did you name observable evidence?"
+      },
+      {
+        "why": "Audit silence.",
+        "how": "Identify a possible missed cost, who could report it, whether the report reaches a decision-maker and what would establish the concern.",
+        "example": "Students may report missing options; audit records and review outcomes before concluding concealment.",
+        "check": "Did you distinguish suspicion from established harm?"
+      },
+      {
+        "why": "Design shared task and Return.",
+        "how": "Name a limited task people can support for different reasons; specify who reviews consequences, when and how correction is possible.",
+        "example": "Audit missed options together; route findings to authorized reviewers and revise the policy if warranted.",
+        "check": "Did you distinguish detecting a problem from containing or repairing it?"
+      }
+    ],
+    "transfer": "A hiring tool improves speed but has disputed results. Identify a shared audit task and a route for consequential correction."
+  }
+}
