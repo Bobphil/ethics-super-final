@@ -1,0 +1,190 @@
+{
+  "build": "PHILOSOPHY-LAB-FOUNDATION-1",
+  "date": "2026-11-29",
+  "status": "FOUNDATION_PREPARED_NOT_SITE_DEPLOYED",
+  "corporation": {
+    "legal_name": "Philosophy Lab Corporation",
+    "jurisdiction": "Florida",
+    "s_election": "owner-reported; not independently verified",
+    "sunbiz_document": "P98000092559",
+    "state_status": "search index indicates active; full entity record not retrieved",
+    "domain": "philosophylab.com",
+    "domain_control": "owner-reported; registrar and hosting access pending",
+    "publisher": "existing corporate imprint; Bowker record pending"
+  },
+  "audit": [
+    {
+      "url": "https://philosophylab.com/",
+      "result": "retrieved"
+    },
+    {
+      "url": "https://philosophylab.com/prevhome.htm",
+      "result": "retrieved"
+    },
+    {
+      "url": "https://philosophylab.com/programs.htm",
+      "result": "retrieved"
+    },
+    {
+      "url": "https://philosophylab.com/particip.htm",
+      "result": "indexed"
+    },
+    {
+      "url": "https://philosophylab.com/contact.htm",
+      "result": "retrieved"
+    },
+    {
+      "url": "https://philosophylab.com/dvd.htm",
+      "result": "cache miss"
+    },
+    {
+      "url": "https://philosophylab.com/sourcebk.htm",
+      "result": "cache miss"
+    },
+    {
+      "url": "https://philosophylab.com/guide.htm",
+      "result": "cache miss"
+    },
+    {
+      "url": "https://www.issuesinsport.com/",
+      "result": "timeout"
+    }
+  ],
+  "projects": [
+    {
+      "id": "PL-MI",
+      "title": "Moral Inquiry",
+      "division": "Publications",
+      "url": "https://pressbooks.pub/ethicalhistory/",
+      "status": "Public reading reported; license/print clearance pending",
+      "evidence": "Prior identity and publication records; live manuscript not reverified"
+    },
+    {
+      "id": "PL-MI-WB",
+      "title": "Moral Inquiry Interactive Workbooks",
+      "division": "Learning",
+      "url": "https://bobphil.github.io/ethics-super-final/ETHICS-SUPER-14-1.html",
+      "status": "Frozen instructional baseline with editorial amendment; hosted visual check pending"
+    },
+    {
+      "id": "PL-MI-JRN",
+      "title": "Personal Ethics Journal",
+      "division": "Learning",
+      "url": "https://github.com/Bobphil/ethics-super-final/blob/main/ETHICS-JOURNAL-WAY-OF-LIFE-1-PROMPTS.md",
+      "status": "14 prompts prepared; Canvas deployment pending"
+    },
+    {
+      "id": "PL-MI-POR",
+      "title": "My Ethics Tool Portfolio",
+      "division": "Learning",
+      "url": "https://bobphil.github.io/ethics-super-final/My-Ethics-Tool-Portfolio.html",
+      "status": "Executable integration passed; genuine browser handoff pending"
+    },
+    {
+      "id": "PL-MI-LAB",
+      "title": "Power and Flourishing Laboratory",
+      "division": "Learning",
+      "url": "https://bobphil.github.io/ethics-power-flourishing-lab/ETHICS-PFLAB-14-1.html",
+      "status": "Optional; production handoff browser acceptance pending"
+    },
+    {
+      "id": "PL-PH",
+      "title": "History of Philosophy instructional ecosystem",
+      "division": "Publications and Learning",
+      "url": null,
+      "status": "Development / institutional deployment reconciliation required"
+    },
+    {
+      "id": "PL-FSP",
+      "title": "Full-Stack Philosophy Encyclopedia",
+      "division": "Research",
+      "url": "https://bobphil.github.io/fsp-cartography/#/",
+      "status": "Existing reader; individual work status must be verified"
+    },
+    {
+      "id": "PL-CEG",
+      "title": "CEG and BIG STAG experimental archive",
+      "division": "Experimental Research",
+      "url": "https://github.com/Bobphil/fsp-ceg-big-stag-experimental-archive",
+      "status": "Repository listed; release claims require pinned archive evidence"
+    },
+    {
+      "id": "PL-HIA",
+      "title": "Here I Am / Meditations",
+      "division": "Research and Learning",
+      "url": null,
+      "status": "Works in development; public release not assumed"
+    },
+    {
+      "id": "PL-VR",
+      "title": "Lives in Transformation and situated VR inquiry",
+      "division": "Experiences",
+      "url": null,
+      "status": "Prototype research; deployment and rights pending"
+    },
+    {
+      "id": "PL-SPORT",
+      "title": "Issues in Sport legacy courseware",
+      "division": "Legacy Archive",
+      "url": "https://philosophylab.com/prevhome.htm",
+      "status": "Public catalog retrieved; physical and digital holdings unverified"
+    },
+    {
+      "id": "PL-SPORT-VIDEO",
+      "title": "Sports and Society video series",
+      "division": "Legacy Archive",
+      "url": "https://philosophylab.com/programs.htm",
+      "status": "26 programs cataloged; streaming rights and masters unverified"
+    }
+  ],
+  "legacy": {
+    "lessons": 13,
+    "video_programs": 26,
+    "dvd_hours_reported": 20,
+    "physical_inventory": "pending",
+    "rights": "pending",
+    "catalog_sources": [
+      "https://philosophylab.com/prevhome.htm",
+      "https://philosophylab.com/programs.htm",
+      "https://iucat.iu.edu/iub/9685939",
+      "https://ci.nii.ac.jp/ncid/BA81591290"
+    ],
+    "title_reconciliation": "Owner recalls Ethical Issues in Sport; site names Voices in Sports and Society source book and Issues in Sport Study Guide. Verify title pages, editions and ISBNs before cataloging."
+  },
+  "isbn": {
+    "existing_inventory": "owner-reported; actual numbers not supplied",
+    "assignments": [],
+    "template": {
+      "isbn": "",
+      "format": "",
+      "title": "",
+      "edition": "",
+      "status": "unverified",
+      "bowker_record": "",
+      "assignment_date": ""
+    }
+  },
+  "preservation": {
+    "full_backup": "pending",
+    "dns_change": false,
+    "hosting_change": false,
+    "media_publication": false
+  },
+  "gates": [
+    "Verify corporation status and publisher metadata",
+    "Obtain hosting and registrar details without credentials in chat",
+    "Back up full site and export DNS records privately",
+    "Inventory physical media and rights",
+    "Reconcile existing ISBN block",
+    "Approve architecture and staging repository",
+    "Test preview and migration/rollback",
+    "Authorize production switch"
+  ],
+  "sources": [
+    "https://philosophylab.com/",
+    "https://philosophylab.com/prevhome.htm",
+    "https://philosophylab.com/programs.htm",
+    "https://philosophylab.com/particip.htm",
+    "https://dos.fl.gov/sunbiz/search/"
+  ]
+}
