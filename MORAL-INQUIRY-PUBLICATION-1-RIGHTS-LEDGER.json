@@ -1,0 +1,262 @@
+{
+  "build": "MORAL-INQUIRY-PUBLICATION-1",
+  "status": "DRAFT_RELEASE_HELD",
+  "chapter_inventory": [
+    {
+      "id": "CH01",
+      "title": "What Do You Actually Know?",
+      "case": "Nail Through the Boot",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/chapter-1/",
+      "risk": "BMJ nail anecdote: verify Fisher/Hassan/O’Connor report, quotation and any reproduced image separately; original report not retrieved.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH02",
+      "title": "Socrates and Plato",
+      "case": "Law / Direction of Justification",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/socrates-and-plato/",
+      "risk": "Ancient Greek source texts versus modern translations, editions and editorial notes.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH03",
+      "title": "Aristotle",
+      "case": "Roger Boisjoly / Challenger",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/aristotle/",
+      "risk": "Rogers Commission official report versus contractor exhibits, photographs and third-party accounts.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH04",
+      "title": "What Can Fortune Take From You?",
+      "case": "Hanna / Agency Under Extreme Constraint",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/what-can-fortune-take-from-you/",
+      "risk": "Hanna memoir: verify paraphrase/quotation and permission for any reproduced material.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH05",
+      "title": "What Makes Law More Than Command?",
+      "case": "Who Gets the Study Room?",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/what-makes-law-more-than-command/",
+      "risk": "Aquinas original texts versus modern translations; fictional study-room case authorship.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH06",
+      "title": "Why Obey?",
+      "case": "Mandela / South African Transition",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/why-obey/",
+      "risk": "Mandela speeches, memoir, photos and archive terms; historical facts versus expression.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH07",
+      "title": "How Do We Come to Care?",
+      "case": "Gulf Pines / Mrs. Alvarez and Danielle",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/how-do-we-come-to-care/",
+      "risk": "Hume/Smith editions and modern commentary; fictional Gulf Pines case authorship.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH08",
+      "title": "What Do We Owe Persons When Sympathy Is Not Enough?",
+      "case": "Leila / Hidden Leave Option",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/what-do-we-owe-persons-when-sympathy-is-not-enough/",
+      "risk": "Kant translations and commentary; fictional Leila case authorship.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH09",
+      "title": "What Happens to Everyone Affected?",
+      "case": "Gulf Pines / Respiratory-Outbreak Visitation Policy",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/what-happens-to-everyone-affected/",
+      "risk": "Bentham/Mill editions and modern commentary; fictional outbreak case authorship.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH10",
+      "title": "What Is Shaping the Choice Before You Choose?",
+      "case": "FlexWorks",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/what-is-shaping-the-choice-before-you-choose/",
+      "risk": "Marx/Nietzsche translations and modern commentary; FlexWorks fictional profiles.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH11",
+      "title": "Would You Choose the Rules Before Knowing Your Place?",
+      "case": "Commonwealth Colleges",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/would-you-choose-the-rules-before-knowing-your-place/",
+      "risk": "Rawls excerpts and commentary; fictional scholarship profiles.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH12",
+      "title": "What Are People Actually Able to Do and Be?",
+      "case": "Maathai Historical Anchor / Kijani Community Tree Project",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/what-are-people-actually-able-to-do-and-be/",
+      "risk": "Maathai writings, Nobel lecture, photographs and Green Belt materials; Kijani fictional dossier.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH13",
+      "title": "When Is a Choice Still Yours?",
+      "case": "Gage / The Changed Agent",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/when-is-a-choice-still-yours/",
+      "risk": "Harlow historical reports versus later reconstructions and images; fictional Changed Agent case.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    },
+    {
+      "id": "CH14",
+      "title": "Where Does a Mind Begin, and Who Decides?",
+      "case": "Emergence World (2026), with Asilomar to Cambridge",
+      "source": "https://pressbooks.pub/ethicalhistory/chapter/where-does-a-mind-begin-and-who-decides/",
+      "risk": "Emergence World papers, figures, code and dataset licenses separately; Asilomar/Cambridge records and images.",
+      "status": "UNINSPECTED_LIVE_TEXT",
+      "items": []
+    }
+  ],
+  "additional_inventory": [
+    {
+      "id": "EX1",
+      "title": "Preface and front matter",
+      "status": "PENDING_INVENTORY",
+      "items": []
+    },
+    {
+      "id": "EX2",
+      "title": "New cover and all cover fonts/assets",
+      "status": "PENDING_INVENTORY",
+      "items": []
+    },
+    {
+      "id": "EX3",
+      "title": "Transition and closing pages",
+      "status": "PENDING_INVENTORY",
+      "items": []
+    },
+    {
+      "id": "EX4",
+      "title": "All interior images, tables and figures",
+      "status": "PENDING_INVENTORY",
+      "items": []
+    },
+    {
+      "id": "EX5",
+      "title": "All linked/embedded media and downloadable files",
+      "status": "PENDING_INVENTORY",
+      "items": []
+    },
+    {
+      "id": "EX6",
+      "title": "Journal prompts and workbook text",
+      "status": "PENDING_INVENTORY",
+      "items": []
+    },
+    {
+      "id": "EX7",
+      "title": "Software code and dependencies",
+      "status": "PENDING_INVENTORY",
+      "items": []
+    },
+    {
+      "id": "EX8",
+      "title": "Instructor quizzes and answer keys",
+      "status": "PENDING_INVENTORY",
+      "items": []
+    }
+  ],
+  "item_template": {
+    "location": "",
+    "description": "",
+    "creator": "",
+    "exact_source_edition": "",
+    "rights_holder": "",
+    "license": "",
+    "permission_evidence_private_reference": "",
+    "web": "UNKNOWN",
+    "print_commercial": "UNKNOWN",
+    "adaptation": "UNKNOWN",
+    "attribution": "",
+    "fair_use_analysis_private_reference": "",
+    "decision": "PENDING",
+    "reviewer_date": ""
+  },
+  "human_authorship_template": {
+    "section": "",
+    "date": "",
+    "human_expression": "",
+    "human_selection_arrangement": "",
+    "AI_generated_material": "",
+    "AI_assisted_edits": "",
+    "evidence_private_reference": "",
+    "registration_exclusion": "",
+    "KDP_disclosure": "PENDING"
+  },
+  "edition_metadata": {
+    "title": "Moral Inquiry",
+    "subtitle": "A Historical Introduction to Ethics and Enhanced Critical Thinking",
+    "author": "Robert Mertzman",
+    "imprint": null,
+    "edition": null,
+    "publication_date": null,
+    "ISBN": {
+      "paperback": null,
+      "hardcover": null,
+      "EPUB": null,
+      "PDF": null
+    },
+    "current_license": "UNKNOWN",
+    "proposed_license": "CC BY-NC-SA 4.0",
+    "print_page_count": null,
+    "trim": null,
+    "price": null
+  },
+  "gates": [
+    {
+      "id": "G1",
+      "status": "PENDING"
+    },
+    {
+      "id": "G2",
+      "status": "PENDING"
+    },
+    {
+      "id": "G3",
+      "status": "PENDING"
+    },
+    {
+      "id": "G4",
+      "status": "PENDING"
+    },
+    {
+      "id": "G5",
+      "status": "PENDING"
+    },
+    {
+      "id": "G6",
+      "status": "PENDING"
+    },
+    {
+      "id": "G7",
+      "status": "PENDING"
+    },
+    {
+      "id": "G8",
+      "status": "PENDING"
+    }
+  ]
+}
