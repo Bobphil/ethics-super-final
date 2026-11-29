@@ -1,0 +1,114 @@
+{
+  "build": "ETHICS-COURSE-LAUNCH-ACCEPTANCE-1",
+  "method": "Actual saveCard, Storage, Portfolio report/handoff, production Lab validator in simulated DOM with in-memory localStorage. Synthetic values only. Not browser/Canvas acceptance.",
+  "checks": [
+    {
+      "name": "CH01 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH02 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH03 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH04 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH05 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH06 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH07 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH08 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH09 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH10 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH11 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH12 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH13 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "CH14 actual saveCard",
+      "pass": true
+    },
+    {
+      "name": "Production storage roundtrip",
+      "pass": true
+    },
+    {
+      "name": "Portfolio reads actual saved state",
+      "pass": true
+    },
+    {
+      "name": "Midterm actual generated report",
+      "pass": true
+    },
+    {
+      "name": "Final actual generated report",
+      "pass": true
+    },
+    {
+      "name": "Serialized Portfolio handoff accepted by production validator",
+      "pass": true
+    },
+    {
+      "name": "14 tools and cards",
+      "pass": true
+    },
+    {
+      "name": "Demo explicitly rejected",
+      "pass": true
+    },
+    {
+      "name": "Missing Tool rejected",
+      "pass": true
+    },
+    {
+      "name": "Unready rejected",
+      "pass": true
+    },
+    {
+      "name": "Actual REOPEN blocks readiness",
+      "pass": true
+    },
+    {
+      "name": "Actual REOPEN blocks export",
+      "pass": true
+    },
+    {
+      "name": "Resave restores handoff",
+      "pass": true
+    },
+    {
+      "name": "REOPEN snapshot retained",
+      "pass": true
+    }
+  ]
+}
