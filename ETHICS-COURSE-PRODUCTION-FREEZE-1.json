@@ -1,0 +1,279 @@
+{
+  "id": "ETHICS-COURSE-PRODUCTION-FREEZE-1",
+  "date": "2026-11-28",
+  "disposition": "INSTRUCTIONAL_BASELINE_FROZEN_DEPLOYMENT_ACCEPTANCE_OPEN",
+  "files": [
+    {
+      "repository": "Bobphil/ethics-super-final",
+      "path": "ETHICS-SUPER-14-1.html",
+      "commit": "f927c2eb5ad09cdf05588b1febd5e9125e431466",
+      "blob_sha": "122a70bf0738723ea85496f827b559c9155e3852",
+      "immutable_url": "https://github.com/Bobphil/ethics-super-final/blob/f927c2eb5ad09cdf05588b1febd5e9125e431466/ETHICS-SUPER-14-1.html"
+    },
+    {
+      "repository": "Bobphil/ethics-super-final",
+      "path": "My-Ethics-Tool-Portfolio.html",
+      "commit": "1c3062ca19dc1995d8492c47aeb756d8970e89ad",
+      "blob_sha": "367c6e705e41729e3257f337f8ce99b5ed0b14da",
+      "immutable_url": "https://github.com/Bobphil/ethics-super-final/blob/1c3062ca19dc1995d8492c47aeb756d8970e89ad/My-Ethics-Tool-Portfolio.html"
+    },
+    {
+      "repository": "Bobphil/ethics-super-final",
+      "path": "ETHICS-PB-URL-BIND-1_MANIFEST.json",
+      "commit": "1c3062ca19dc1995d8492c47aeb756d8970e89ad",
+      "blob_sha": "cc17ae967ad3c2e42f83270c32c5f7b767d382d0",
+      "immutable_url": "https://github.com/Bobphil/ethics-super-final/blob/1c3062ca19dc1995d8492c47aeb756d8970e89ad/ETHICS-PB-URL-BIND-1_MANIFEST.json"
+    },
+    {
+      "repository": "Bobphil/ethics-super-final",
+      "path": "ETHICS-SUPER-CASE-PACKETS-1A-CANVAS-SYNC.md",
+      "commit": "1c3062ca19dc1995d8492c47aeb756d8970e89ad",
+      "blob_sha": "f733ce4e6be2a5b6a1d41d1ff8ee2c9087e13da4",
+      "immutable_url": "https://github.com/Bobphil/ethics-super-final/blob/1c3062ca19dc1995d8492c47aeb756d8970e89ad/ETHICS-SUPER-CASE-PACKETS-1A-CANVAS-SYNC.md"
+    },
+    {
+      "repository": "Bobphil/ethics-power-flourishing-lab",
+      "path": "ETHICS-PFLAB-14-1.html",
+      "commit": "c85f59fd5f359c38d678daa727224bd80d5759ff",
+      "blob_sha": "71afe710ca3b32608d590184a7e1b702ea030eaa",
+      "immutable_url": "https://github.com/Bobphil/ethics-power-flourishing-lab/blob/c85f59fd5f359c38d678daa727224bd80d5759ff/ETHICS-PFLAB-14-1.html"
+    },
+    {
+      "repository": "Bobphil/ethics-power-flourishing-lab",
+      "path": "ETHICS-PFLAB-14-1-INSTRUCTOR-REVIEW.html",
+      "commit": "c85f59fd5f359c38d678daa727224bd80d5759ff",
+      "blob_sha": "712f4434a1c3b044e6fc676c823f7d3309af0782",
+      "immutable_url": "https://github.com/Bobphil/ethics-power-flourishing-lab/blob/c85f59fd5f359c38d678daa727224bd80d5759ff/ETHICS-PFLAB-14-1-INSTRUCTOR-REVIEW.html"
+    }
+  ],
+  "contracts": {
+    "super_build": "ETHICS-SUPER-14-1",
+    "content_version": "ETHICS-BEYOND-BOUNDARIES-14CH-2026-11-22",
+    "schema": "2.3.0",
+    "storage": "ETHICS_SUPER_14_1_14CH_V1",
+    "legacy_storage": "ETHICS_SUPER_REDO_1_12CH_V3",
+    "handoff_schema": "ETHICS-PFLAB-HANDOFF-1",
+    "lab_storage": "ethics.pflab.14.1",
+    "review_storage": "ethics.pflab.14.1.instructor-review",
+    "chapter_count": 14,
+    "move_count": 56,
+    "targeted_readings": 53
+  },
+  "chapters": [
+    {
+      "id": "CH01",
+      "title": "What Do You Actually Know?",
+      "tool": "Ethical Attention / First Map Audit",
+      "case": "Nail Through the Boot",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/chapter-1/"
+    },
+    {
+      "id": "CH02",
+      "title": "Socrates and Plato",
+      "tool": "Examination / Reason-Giving Audit",
+      "case": "Law / Direction of Justification",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/socrates-and-plato/"
+    },
+    {
+      "id": "CH03",
+      "title": "Aristotle",
+      "tool": "Formation / Practical-Wisdom Audit",
+      "case": "Roger Boisjoly / Challenger",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/aristotle/"
+    },
+    {
+      "id": "CH04",
+      "title": "What Can Fortune Take From You?",
+      "tool": "Control / Desire / Moral-Range Audit",
+      "case": "Hanna / Agency Under Extreme Constraint",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/what-can-fortune-take-from-you/"
+    },
+    {
+      "id": "CH05",
+      "title": "What Makes Law More Than Command?",
+      "tool": "Moral Authority / Common-Good Audit",
+      "case": "Who Gets the Study Room?",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/what-makes-law-more-than-command/"
+    },
+    {
+      "id": "CH06",
+      "title": "Why Obey?",
+      "tool": "Legitimacy / Standing Audit",
+      "case": "Mandela / South African Transition",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/why-obey/"
+    },
+    {
+      "id": "CH07",
+      "title": "How Do We Come to Care?",
+      "tool": "Perspective / Moral-Visibility Audit",
+      "case": "Gulf Pines / Mrs. Alvarez and Danielle",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/how-do-we-come-to-care/"
+    },
+    {
+      "id": "CH08",
+      "title": "What Do We Owe Persons When Sympathy Is Not Enough?",
+      "tool": "Respect / Duty / Autonomy Audit",
+      "case": "Leila / Hidden Leave Option",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/what-do-we-owe-persons-when-sympathy-is-not-enough/"
+    },
+    {
+      "id": "CH09",
+      "title": "What Happens to Everyone Affected?",
+      "tool": "Consequence / Welfare / Harm Audit",
+      "case": "Gulf Pines / Respiratory-Outbreak Visitation Policy",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/what-happens-to-everyone-affected/"
+    },
+    {
+      "id": "CH10",
+      "title": "What Is Shaping the Choice Before You Choose?",
+      "tool": "Background Power / Genealogy Audit",
+      "case": "FlexWorks",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/what-is-shaping-the-choice-before-you-choose/"
+    },
+    {
+      "id": "CH11",
+      "title": "Would You Choose the Rules Before Knowing Your Place?",
+      "tool": "Fair-Structure / Veil-of-Ignorance Audit",
+      "case": "Commonwealth Colleges",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/would-you-choose-the-rules-before-knowing-your-place/"
+    },
+    {
+      "id": "CH12",
+      "title": "What Are People Actually Able to Do and Be?",
+      "tool": "Dependency / Effective-Capability Audit",
+      "case": "Maathai Historical Anchor / Kijani Community Tree Project",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/what-are-people-actually-able-to-do-and-be/"
+    },
+    {
+      "id": "CH13",
+      "title": "When Is a Choice Still Yours?",
+      "tool": "Agency-Conditions / Responsibility Audit",
+      "case": "Gage / The Changed Agent",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/when-is-a-choice-still-yours/"
+    },
+    {
+      "id": "CH14",
+      "title": "Where Does a Mind Begin, and Who Decides?",
+      "tool": "Moral-Circle / Enclosure / Shared-Task Audit",
+      "case": "Emergence World (2026), with Asilomar to Cambridge",
+      "move_ids": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "reading": "https://pressbooks.pub/ethicalhistory/chapter/where-does-a-mind-begin-and-who-decides/"
+    }
+  ],
+  "acceptance": {
+    "fresh_file_pin_matches": "6/6",
+    "inherited_executable_checks": "56/56",
+    "instructor_review_open": "PASS_USER_REPORTED",
+    "narrow_screen": "PASS_USER_REPORTED",
+    "student_portfolio_to_lab_browser": "PENDING",
+    "spc_canvas": "PENDING",
+    "hcc_canvas": "PENDING",
+    "live_pressbooks_text_quiz_journal_content": "NOT_INDEPENDENTLY_RETRIEVED_IN_FREEZE",
+    "historical_primary_source_limit": "BMJ original not retrieved in previous reconciliation; Emergence World author-reported"
+  },
+  "change_policy": {
+    "allowed": [
+      "defect correction",
+      "accessibility or navigation repair",
+      "link and provenance correction",
+      "institutional deployment adjustment",
+      "privacy or data integrity correction"
+    ],
+    "requires_new_version": [
+      "chapter/tool identity changes",
+      "new cases or substantial case changes",
+      "assessment changes",
+      "schema or storage migration",
+      "Lab readiness or authorization changes"
+    ],
+    "rules": [
+      "record defect and affected contract",
+      "test impacted paths and negative cases",
+      "preserve rollback and student records",
+      "document instructor acceptance and release ceiling"
+    ]
+  }
+}
